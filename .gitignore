@@ -1,0 +1,28 @@
+# Environnement privé, profils et données du clavier
+/.analyse/
+/.session/
+/Profils/
+/sauvegardes/
+/Echanges/
+/K15/initial/
+/LISEZ-MOI.md
+/*.desktop
+
+# Application du fabricant et sorties de construction
+/K15/app/
+*.[Ee][Xx][Ee]
+*.[Dd][Ll][Ll]
+*.bin
+*.dct
+*.mcf
+*.log
+*.zst
+*.zip
+*.ico
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+.env
+.env.*
